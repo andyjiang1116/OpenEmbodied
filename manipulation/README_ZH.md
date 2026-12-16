@@ -61,6 +61,7 @@ Agent 式系统在机器人工具或学习型策略外增加决策层。关键�
 | [GPT-6 Astra as an Embodied Policy](agents/gpt-as-policy_ZH.md) | 直接给出末端目标，或接受、修正 π0.5 提案 | 宿主程序验证目标并执行受约束的动作片段 |
 | [π0.5 + Astra 按需介入](agents/pi05-call-astra_ZH.md) | 本地 CALL 检测器触发后负责恢复 | 冻结的 π0.5 承担常规控制 |
 | [GPT-Policy](agents/gpt-policy_ZH.md) | 根据示教和反馈发出结构化机器人工具请求 | 工具适配器将请求转成可执行运动 |
+| [Fast-RUA](agents/fast-rua_ZH.md) | 以简洁 Python 工具调用执行三维感知和机器人运动 | 本地模型与持续运行的执行框架组成观测—动作闭环 |
 
 **适用场景：** 任务分解、指令变化或失败恢复需要高层决策，而固定底层策略不足以独立处理。Agent 仍依赖控制器限位、坐标转换与机器人反馈。
 

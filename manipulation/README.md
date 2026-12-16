@@ -61,6 +61,7 @@ Agent-based systems add a decision layer around robot tools or learned policies.
 | [GPT-6 Astra as an Embodied Policy](agents/gpt-as-policy.md) | Direct end-effector targets, or acceptance/correction of a π0.5 proposal | Host validates targets and executes bounded segments |
 | [π0.5 + Astra with Selective Intervention](agents/pi05-call-astra.md) | Recovery after a local CALL detector triggers | Frozen π0.5 remains the ordinary controller |
 | [GPT-Policy](agents/gpt-policy.md) | Structured robot-tool requests informed by demonstrations and feedback | Tool adapters convert requests into executable motion |
+| [Fast-RUA](agents/fast-rua.md) | Concise Python tool calls for 3D perception and robot motion | Local model and persistent harness close the observation-action loop |
 
 **Where it fits.** These systems address task decomposition, changing instructions, and recovery when a fixed low-level policy is insufficient. They still depend on controller limits, coordinate conversion, and robot feedback.
 
