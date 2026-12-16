@@ -60,6 +60,9 @@ Closed-loop control systems that combine multimodal reasoning, robot tools, exec
 - [π0.5 + Astra with Selective Intervention](manipulation/agents/pi05-call-astra.md) — learned handoff for recovery.
 - [GPT-Policy](manipulation/agents/gpt-policy.md) — in-context robot learning through a constrained tool interface.
 - [Fast-RUA](manipulation/agents/fast-rua.md) — locally served robot-use agent with 3D perception tools, concise reasoning, and simulation post-training.
+- [Unified-RUA](manipulation/agents/unified-rua.md) — one model for reasoning, tool use and continuous trajectory generation.
+
+[Compare manipulation agents](manipulation/analysis/agents/README.md)
 
 #### [Grasping](manipulation/models/grasping/README.md)
 

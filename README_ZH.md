@@ -60,6 +60,9 @@ OpenEmbodied 是面向具身智能研究的资料库，按研究方向组织模�
 - [π0.5 + Astra 按需介入](manipulation/agents/pi05-call-astra_ZH.md) — 针对恢复场景学习控制权切换。
 - [GPT-Policy](manipulation/agents/gpt-policy_ZH.md) — 通过受约束工具接口进行上下文机器人学习。
 - [Fast-RUA](manipulation/agents/fast-rua_ZH.md) — 结合三维感知工具、简洁推理与仿真后训练的本地部署机器人使用智能体。
+- [Unified-RUA](manipulation/agents/unified-rua_ZH.md) — 根据当前观测选择推理、工具调用或连续轨迹生成。
+
+[Agent 技术路线对比](manipulation/analysis/agents/README_ZH.md)
 
 #### [Grasping](manipulation/models/grasping/README_ZH.md)
 

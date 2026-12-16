@@ -10,6 +10,7 @@ Robot manipulation methods differ in what they predict and where their outputs e
 - [Agent-based systems](agents/README.md): tool use, policy supervision, and recovery.
 - [Evaluation benchmarks](benchmarks/README.md): tasks, metrics, and protocols.
 - [VLA technical analysis](analysis/vla/README.md): architecture, action representations, and evaluation conditions.
+- [Compare manipulation agents](analysis/agents/README.md) — control authority, action interfaces and timing.
 
 ## Method Families at a Glance
 
@@ -62,6 +63,7 @@ Agent-based systems add a decision layer around robot tools or learned policies.
 | [π0.5 + Astra with Selective Intervention](agents/pi05-call-astra.md) | Recovery after a local CALL detector triggers | Frozen π0.5 remains the ordinary controller |
 | [GPT-Policy](agents/gpt-policy.md) | Structured robot-tool requests informed by demonstrations and feedback | Tool adapters convert requests into executable motion |
 | [Fast-RUA](agents/fast-rua.md) | Concise Python tool calls for 3D perception and robot motion | Local model and persistent harness close the observation-action loop |
+| [Unified-RUA](agents/unified-rua.md) | Reason on demand or predict motion directly | Parallel trajectory decoding through the language head |
 
 **Where it fits.** These systems address task decomposition, changing instructions, and recovery when a fixed low-level policy is insufficient. They still depend on controller limits, coordinate conversion, and robot feedback.
 
