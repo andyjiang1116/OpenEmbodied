@@ -8,7 +8,7 @@
 
 ### 🧠 [Vision-Language-Action Models](vla/README_ZH.md)
 
-将视觉观测与语言指令映射为机器人动作的策略模型。目前收录 OpenVLA、SmolVLA、openpi 模型家族（π0 / π0-FAST / π0.5）和 NVIDIA Isaac GR00T N1.7。
+将视觉观测与语言指令映射为机器人动作的策略模型。目前收录 OpenVLA、SmolVLA、openpi 模型家族（π0 / π0-FAST / π0.5）、[π₁](vla/pi1_ZH.md) 和 NVIDIA Isaac GR00T N1.7。
 
 ### 🌐 [世界动作模型](wam/README_ZH.md)
 

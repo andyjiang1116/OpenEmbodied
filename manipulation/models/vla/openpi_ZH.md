@@ -1,6 +1,6 @@
 # openpi：π0 / π0-FAST / π0.5
 
-[English](openpi.md)
+[English](openpi.md) · [π₁](pi1_ZH.md)
 
 > **类别：** 视觉—语言—动作模型 · [官方仓库](https://github.com/Physical-Intelligence/openpi) · [π0 项目介绍](https://www.pi.website/blog/pi0) · [π0.5 项目介绍](https://www.pi.website/blog/pi05) · [论文](https://arxiv.org/abs/2410.24164)
 

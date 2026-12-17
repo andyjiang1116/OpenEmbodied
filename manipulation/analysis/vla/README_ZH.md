@@ -13,6 +13,7 @@ VLA 项目的开放范围并不一致：推理代码、训练代码、模型权�
 - [OpenVLA / OpenVLA-OFT](../../models/vla/openvla_ZH.md)：基于预训练视觉语言模型和 Open X-Embodiment 数据的 7B 参数模型系列。
 - [SmolVLA](../../models/vla/smolvla_ZH.md)：与 LeRobot 工具链集成的 450M 参数流匹配策略。
 - [π0 / π0-FAST / π0.5 与 openpi](../../models/vla/openpi_ZH.md)：涵盖流匹配与自回归动作表示，并提供基础和任务专用权重。
+- [π₁](../../models/vla/pi1_ZH.md) — 动作原生预训练、分层推理与异步动作生成。
 - [Isaac GR00T N1.7](../../models/vla/gr00t-n1.7_ZH.md)：提供跨机器人形态微调、评测与部署流程。
 
 模型在动作表示、适配方式、开放资源和机器人接口方面存在差异。性能结果需要结合任务、机器人形态、训练数据与评测协议解读。

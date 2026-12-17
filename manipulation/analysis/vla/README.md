@@ -13,6 +13,7 @@ This comparison covers four VLA model families with publicly documented implemen
 - [OpenVLA / OpenVLA-OFT](../../models/vla/openvla.md): the influential 7B open-source VLA line built on a pretrained VLM and Open X-Embodiment data.
 - [SmolVLA](../../models/vla/smolvla.md): a compact 450M flow-matching policy integrated with the LeRobot ecosystem.
 - [π0 / π0-FAST / π0.5 via openpi](../../models/vla/openpi.md): Physical Intelligence's flow-based and autoregressive policy family with released base and task checkpoints.
+- [π₁](../../models/vla/pi1.md) — action-native pretraining, hierarchical reasoning and asynchronous action generation.
 - [Isaac GR00T N1.7](../../models/vla/gr00t-n1.7.md): NVIDIA's cross-embodiment VLA stack with documented fine-tuning, evaluation, and deployment paths.
 
 These models differ in action representation, adaptation path, released artifacts, and supported robot interfaces. Performance claims must be read alongside the task, embodiment, training data, and evaluation protocol.

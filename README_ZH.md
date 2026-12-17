@@ -41,6 +41,7 @@ OpenEmbodied 是面向具身智能研究的资料库，按研究方向组织模�
 - [OpenVLA / OpenVLA-OFT](manipulation/models/vla/openvla_ZH.md)
 - [SmolVLA](manipulation/models/vla/smolvla_ZH.md)
 - [openpi：π0 / π0-FAST / π0.5](manipulation/models/vla/openpi_ZH.md)
+- [π₁](manipulation/models/vla/pi1_ZH.md) — 动作原生预训练、分层推理与异步动作生成。 [接入与仿真示例](manipulation/models/vla/pi1_ZH.md#usage)
 - [NVIDIA Isaac GR00T N1.7](manipulation/models/vla/gr00t-n1.7_ZH.md)
 
 #### [世界动作模型（WAM）](manipulation/models/wam/README_ZH.md)
