@@ -31,3 +31,11 @@
 - [Isaac GR00T 官方仓库](https://github.com/NVIDIA/Isaac-GR00T)
 - [GR00T N1 研究主页](https://research.nvidia.com/publication/2025-03_nvidia-isaac-gr00t-n1-open-foundation-model-humanoid-robots)
 - [GR00T N1 论文](https://arxiv.org/abs/2503.14734)
+
+## π₁
+
+- [π₁](../../models/vla/pi1_ZH.md) · [Physical Intelligence](https://www.pi.website/blog/pi1)
+
+## Ora
+
+- [Ora](../../models/vla/ora_ZH.md) · [Amazon FAR](https://github.com/amazon-far/Ora) · [Hugging Face](https://huggingface.co/Amazon-FAR/Ora-BF16) · [ABC](https://github.com/amazon-far/Ora/blob/main/docs/workflows/evaluations.md)

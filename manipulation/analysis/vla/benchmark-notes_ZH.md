@@ -47,3 +47,7 @@ SimplerEnv 检验仿真评测与对应真机评测的一致性。结果需要说
 ```
 
 这些信息支持复查结果，但不同协议下的分数仍不能直接比较。
+
+## Ora · ABC
+
+[Ora](../../models/vla/ora_ZH.md) 的 [ABC 评测](https://github.com/amazon-far/Ora/blob/main/docs/workflows/evaluations.md) 包含 29 项任务，每项 20 个种子。报告时分别列出计划回合、执行异常与完成回合，注明成功率分母。对照推测解码时保持精度、后端和并发工作站数相同。

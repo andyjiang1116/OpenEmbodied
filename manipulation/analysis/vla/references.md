@@ -32,3 +32,11 @@ Links below are official project-owned repositories, project pages, documentatio
 - [GR00T N1 publication page](https://research.nvidia.com/publication/2025-03_nvidia-isaac-gr00t-n1-open-foundation-model-humanoid-robots)
 - [GR00T N1 paper](https://arxiv.org/abs/2503.14734)
 
+
+## π₁
+
+- [π₁](../../models/vla/pi1.md) · [Physical Intelligence](https://www.pi.website/blog/pi1)
+
+## Ora
+
+- [Ora](../../models/vla/ora.md) · [Amazon FAR](https://github.com/amazon-far/Ora) · [Hugging Face](https://huggingface.co/Amazon-FAR/Ora-BF16) · [ABC](https://github.com/amazon-far/Ora/blob/main/docs/workflows/evaluations.md)

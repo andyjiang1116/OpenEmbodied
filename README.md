@@ -42,6 +42,7 @@ Robot policies that map visual observations and language instructions to actions
 - [SmolVLA](manipulation/models/vla/smolvla.md)
 - [openpi: π0 / π0-FAST / π0.5](manipulation/models/vla/openpi.md)
 - [π₁](manipulation/models/vla/pi1.md) — action-native pretraining, hierarchical reasoning and asynchronous action generation. [Access and simulation example](manipulation/models/vla/pi1.md#usage)
+- [Ora](manipulation/models/vla/ora.md) — interleaved reasoning and real-time bimanual control over long contexts.
 - [NVIDIA Isaac GR00T N1.7](manipulation/models/vla/gr00t-n1.7.md)
 
 #### [World Action Models](manipulation/models/wam/README.md)

@@ -33,6 +33,7 @@ VLA 根据视觉观测和语言目标生成机器人动作。接入具体平台�
 | [SmolVLA](models/vla/smolvla_ZH.md) | 流匹配生成连续动作片段 | 紧凑模型，与 LeRobot 数据和机器人工具集成 |
 | [openpi：π0 / π0-FAST / π0.5](models/vla/openpi_ZH.md) | π0、π0.5 使用流匹配；π0-FAST 使用自回归 FAST token | 同一仓库发布多个权重及机器人专用数据变换 |
 | [π₁](models/vla/pi1_ZH.md) | 通过流匹配生成连续动作 | 任务推理与运动推理异步指导控制 |
+| [Ora](models/vla/ora_ZH.md) | 交错生成文本与动作词元 | 长上下文双臂控制与推测解码 |
 | [GR00T N1.7](models/vla/gr00t-n1.7_ZH.md) | 流匹配动作 Transformer | 机器人形态配置与策略服务流程 |
 
 **适用场景：** 已有带动作标注的示教，研究目标是视觉语言条件下的策略学习或任务适配。基础权重通常还需针对目标机器人微调。

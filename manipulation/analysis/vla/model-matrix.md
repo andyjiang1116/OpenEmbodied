@@ -63,3 +63,12 @@ The compute row should be read as a published configuration rather than a hardwa
 
 These categories describe documented interfaces and released artifacts; they are not reproduced performance rankings.
 
+
+## Long-horizon manipulation and real-time control
+
+| Model | Action representation | Resources | Deployment conditions |
+| --- | --- | --- | --- |
+| [π₁](../../models/vla/pi1.md) | Continuous actions via flow matching | Technical report and robot demonstrations | Verify model access and embodiment support |
+| [Ora](../../models/vla/ora.md) | Interleaved text and action tokens | Policy, drafter and simulation environment | Match action tokenizer, camera order and control period |
+
+[π₁](../../models/vla/pi1.md) measures task horizon against expert completion time. The context duration of [Ora](../../models/vla/ora.md) measures how much interaction history fits in memory. These durations quantify different capabilities.

@@ -8,7 +8,7 @@
 
 ### 🧠 [Vision-Language-Action Models](vla/README.md)
 
-Generalist policies that connect visual observations and language instructions to robot actions. This collection currently covers OpenVLA, SmolVLA, the openpi model family (π0 / π0-FAST / π0.5), [π₁](vla/pi1.md), and NVIDIA Isaac GR00T N1.7.
+Generalist policies that connect visual observations and language instructions to robot actions. This collection currently covers OpenVLA, SmolVLA, the openpi model family (π0 / π0-FAST / π0.5), [π₁](vla/pi1.md), [Ora](vla/ora.md), and NVIDIA Isaac GR00T N1.7.
 
 ### 🌐 [World Action Models](wam/README.md)
 

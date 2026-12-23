@@ -56,3 +56,7 @@ Fast-RUA-27B completed every unrestricted episode yet missed every deadline in t
 2. **Match execution.** Use the same layouts, seeds, reset rules and terminal checks. Report how long a call or chunk moves the arm. A tool call may execute several motions.
 3. **Measure time end to end.** Report wall time, success before deadline, median and tail latency. Keep model decoding, perception and movement timestamps so overlapping work is counted only once.
 4. **Separate recovery from initial success.** Count failures detected, corrections attempted and goals recovered. A correct diagnosis still requires an executable correction.
+
+## Long-context VLA policies
+
+[Ora](../../models/vla/ora.md) interleaves reasoning and action tokens. Fast-RUA executes Python tools, while Unified-RUA decodes trajectory coefficients in parallel. Compare motion duration per decision, queue underruns and total task time across these systems.

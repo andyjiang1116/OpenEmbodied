@@ -8,12 +8,13 @@
 
 “Open VLA” can mean very different things. A project may publish inference code but not training data, release weights under a separate license, provide a base checkpoint that still needs task-specific fine-tuning, or report results under a protocol that is not directly comparable with another project.
 
-This comparison covers four VLA model families with publicly documented implementations or checkpoints:
+These models illustrate different action representations and deployment interfaces.
 
 - [OpenVLA / OpenVLA-OFT](../../models/vla/openvla.md): the influential 7B open-source VLA line built on a pretrained VLM and Open X-Embodiment data.
 - [SmolVLA](../../models/vla/smolvla.md): a compact 450M flow-matching policy integrated with the LeRobot ecosystem.
 - [π0 / π0-FAST / π0.5 via openpi](../../models/vla/openpi.md): Physical Intelligence's flow-based and autoregressive policy family with released base and task checkpoints.
 - [π₁](../../models/vla/pi1.md) — action-native pretraining, hierarchical reasoning and asynchronous action generation.
+- [Ora](../../models/vla/ora.md) — interleaved reasoning and real-time bimanual control over long contexts.
 - [Isaac GR00T N1.7](../../models/vla/gr00t-n1.7.md): NVIDIA's cross-embodiment VLA stack with documented fine-tuning, evaluation, and deployment paths.
 
 These models differ in action representation, adaptation path, released artifacts, and supported robot interfaces. Performance claims must be read alongside the task, embodiment, training data, and evaluation protocol.
@@ -25,6 +26,8 @@ These models differ in action representation, adaptation path, released artifact
 | OpenVLA | Discrete action tokens; OFT uses a continuous-action head | 7B checkpoints, inference, fine-tuning, and evaluation code | Robot-specific action normalization; original and OFT recipes differ |
 | SmolVLA | Continuous action chunks generated with flow matching | 450M base model and LeRobot training/inference tools | Task-specific demonstrations and adaptation are generally required |
 | openpi | Flow matching for π0/π0.5; autoregressive tokens for π0-FAST | Base and task checkpoints, training and serving examples | Robot-specific data schema and action interface |
+| [π₁](../../models/vla/pi1.md) | Continuous actions via flow matching | Technical report and robot demonstrations | Verify model access and embodiment support |
+| [Ora](../../models/vla/ora.md) | Interleaved text and action tokens | Policy, drafter and simulation environment | Match action tokenizer, camera order and control period |
 | GR00T N1.7 | Continuous action chunks from a flow-matching action transformer | Checkpoints, fine-tuning workflows, benchmark guides, policy server | Platform-specific dependencies and embodiment configuration |
 
 See the [technical comparison](model-matrix.md) for detailed fields and comparison boundaries.
@@ -64,7 +67,7 @@ LIBERO results can differ through task suite, observation history, image views, 
 
 ## How to Read the Comparison
 
-The four families solve related but not identical engineering problems. OpenVLA's original action tokenizer places robot control in a next-token prediction framework; OpenVLA-OFT changes that output path to continuous actions. SmolVLA uses a smaller vision-language backbone with a flow-matching action expert and shares LeRobot's data and robot interfaces. The openpi repository contains several policies, so π0, π0-FAST, and π0.5 should be selected by checkpoint rather than treated as one architecture. GR00T N1.7 couples a vision-language backbone to an action transformer and relies on embodiment configurations for deployment. These differences explain why model size or benchmark average alone does not identify the easiest system to adapt.
+These families solve related but not identical engineering problems. OpenVLA's original action tokenizer places robot control in a next-token prediction framework; OpenVLA-OFT changes that output path to continuous actions. SmolVLA uses a smaller vision-language backbone with a flow-matching action expert and shares LeRobot's data and robot interfaces. The openpi repository contains several policies, so π0, π0-FAST, and π0.5 should be selected by checkpoint rather than treated as one architecture. GR00T N1.7 couples a vision-language backbone to an action transformer and relies on embodiment configurations for deployment. These differences explain why model size or benchmark average alone does not identify the easiest system to adapt.
 
 Consider a researcher with a new arm and a small demonstration dataset. The first questions are which camera and state fields are recorded, how actions are represented, whether normalization statistics are available, and whether a checkpoint can be fine-tuned under the available compute budget. Only then does a published success rate become relevant. A policy server changes where inference runs, but it does not solve camera calibration, action-coordinate conversion, or real-time control. The [technical comparison](model-matrix.md) records these interfaces, while the [evaluation notes](benchmark-notes.md) specify what must match before comparing results.
 
@@ -75,4 +78,3 @@ Consider a researcher with a new arm and a small demonstration dataset. The firs
 - **Flow matching, FAST tokenization, and published task checkpoints:** openpi.
 - **Cross-embodiment fine-tuning and policy serving:** GR00T N1.7.
 - **Reported benchmark performance:** task suites, observations, training data, and rollout protocols determine whether results are comparable.
-

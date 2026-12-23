@@ -33,6 +33,7 @@ A VLA policy turns visual observations and a language goal into robot actions. T
 | [SmolVLA](models/vla/smolvla.md) | Flow-matching continuous action chunks | Compact model integrated with LeRobot data and robot tools |
 | [openpi: π0 / π0-FAST / π0.5](models/vla/openpi.md) | Flow matching for π0 and π0.5; autoregressive FAST tokens for π0-FAST | Multiple checkpoints and robot-specific data transforms in one repository |
 | [π₁](models/vla/pi1.md) | Flow matching for continuous actions | Task and motion reasoning guide asynchronous control |
+| [Ora](models/vla/ora.md) | Interleaved text and action tokens | Long-context bimanual control with optional speculative decoding |
 | [GR00T N1.7](models/vla/gr00t-n1.7.md) | Flow-matching action transformer | Embodiment configurations and documented serving paths |
 
 **Where it fits.** VLA policies are relevant when demonstrations specify the action behavior and the task is conditioned on visual and language input. A base checkpoint normally still needs adaptation to the target embodiment.

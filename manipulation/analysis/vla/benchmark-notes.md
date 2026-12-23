@@ -59,3 +59,7 @@ Action chunks add another source of variation. A model that predicts a long chun
 4. Report failed runs and protocol deviations alongside successful results when presenting a reproduction study.
 5. A reproduced result requires the environment, checkpoint, and aggregation procedure to be specified.
 
+
+## Ora · ABC
+
+The [ABC evaluation](https://github.com/amazon-far/Ora/blob/main/docs/workflows/evaluations.md) for [Ora](../../models/vla/ora.md) uses 20 seeds per task across 29 tasks. Report planned trials, errors, completed trials and the success-rate denominator. Hold precision, backend and station count fixed when testing speculative decoding.
